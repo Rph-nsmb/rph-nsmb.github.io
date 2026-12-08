@@ -2,6 +2,7 @@
 
 const projects = [
   { path: "/Assets/Projects/mhds.json", weight: 5 },
+  { path: "/Assets/Projects/rphlg.json", weight: 6 },
   { path: "/Assets/Projects/mkvn.json", weight: 6 },
   { path: "/Assets/Projects/wikilg.json", weight: 3 },
   { path: "/Assets/Projects/nmsmb.json", weight: 1 },

@@ -1,6 +1,7 @@
 .welcome {
   font-size: var(--welcome-size);
   font-family: var(--main-font-l);
+  color: var(--title-color)
 }
 
 .introtext {
@@ -11,6 +12,7 @@
 .title {
   font-size: var(--subtitle-size);
   font-family: var(--main-font-m);
+  color: var(--title-color)
 }
 
 .id {
@@ -89,7 +91,7 @@
 .device_title,
 .device_summary {
   font-size: var(--subtitle-size);
-  color: #000000;
+  color: var(--title-color);
   font-family: var(--main-font-m);
 }
 
@@ -97,7 +99,7 @@
   font-size: var(--text-size);
 
   text-align: left;
-  color: #000000;
+  color: var(--text-color);
 
   display: flex;
   flex-direction: column;
@@ -168,6 +170,12 @@
 }
 
 @media (max-width: 800px) {
+  
+  .id {
+    padding: 2rem 1.5rem 1rem 1.5rem;
+    width: 85%;
+  }
+
   .device_summary {
     display: block;
   }
@@ -178,5 +186,12 @@
 
   .device_expand {
     display: block;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .id {
+    width: 90%;
   }
 }

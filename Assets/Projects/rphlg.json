@@ -1,0 +1,14 @@
+{
+  "tags": ["progress"],
+  "name": "Raphaelle's Werewolf",
+  "namestyle": "dark",
+  "color": "linear-gradient(135deg, #000000D0 50%, #650000D0)",
+  "description": "Raphaelle's Werewolf is my own reimagination of the classic Werewolf game. With a ton of characters and a much darker atmosphere, it's a perfect game for a night with many friends!",
+  "img": true,
+  "buttons": [
+    {
+      "label": "Website",
+      "link": "https://rph-nsmb.github.io/lg"
+    }
+  ]
+}

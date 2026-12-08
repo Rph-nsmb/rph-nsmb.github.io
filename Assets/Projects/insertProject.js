@@ -10,7 +10,7 @@ function insertProject(id, project, name) {
               ${project.tags?.includes("cancelled") ? `<span class="tag cancelled">Cancelled</span>` : ""}
            </div>
 
-          <div class="project_contents">
+          <div class="project_contents ${project.namestyle?.includes("dark") ? "dark" : ""}">
             <h1>${project.name}</h1>
           </div>
 

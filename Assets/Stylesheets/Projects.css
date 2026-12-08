@@ -48,20 +48,21 @@
 .tag {
   padding: 0.5rem 1rem;
   border-radius: 25px;
+  box-shadow: 0px 0px 30px 5px rgba(0, 0, 0, 0.1);
 }
 
 .cancelled {
-  background-color: #ff000080;
+  background-color: #ff0000b0;
   color: #ffffff;
 }
 
 .progress {
-  background-color: #fffb0080;
+  background-color: #fffb00b0;
   color: #000000;
 }
 
 .released {
-  background-color: #00ff0080;
+  background-color: #00ff00b0;
   color: #ffffff;
 }
 
@@ -72,7 +73,11 @@
 .project_contents {
   margin-top: -0.5rem;
   text-align: left;
-  color: #000000;
+  color: var(--title-color);
+}
+
+.project_contents.dark {
+  color: #ffffff;
 }
 
 .project_contents h1 {

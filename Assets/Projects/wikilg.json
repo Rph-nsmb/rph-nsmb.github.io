@@ -1,6 +1,7 @@
 {
   "tags": ["released"],
   "name": "Wiki Loup-Garou",
+  "namestyle": "dark",
   "color": "#330000",
   "description": "Wiki Loup-Garou is a french wiki referencing all about the well-known Werewolf game: from the characters to their strategies, including the game variants and custom characters from players!<br>I am a wiki moderator and I contribute to the wiki's activity.",
   "img": true,

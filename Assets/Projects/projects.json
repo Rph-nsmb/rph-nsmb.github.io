@@ -1,4 +1,4 @@
 {
-  "main": ["mhds", "mkvn", "wikilg", "nmsmb"],
+  "main": ["mhds", "rphlg", "mkvn", "wikilg", "nmsmb"],
   "other": ["nppsmb", "sm256"]
 }
