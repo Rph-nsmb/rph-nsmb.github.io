@@ -33,11 +33,11 @@
   },
   {
     "category": "other",
-    "name": "Lichess",
-    "color": "#444444",
-    "description": "Don't expect my elo to be that high",
-    "button": "Rph_nsmb",
-    "link": "https://lichess.org/@/Rph_nsmb"
+    "name": "Steam",
+    "color": "#004594",
+    "description": "Who doesn't like Steam?",
+    "button": "Rph",
+    "link": "https://steamcommunity.com/id/rph_nsmb/"
   },
   {
     "category": "other",

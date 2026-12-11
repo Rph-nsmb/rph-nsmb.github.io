@@ -1,16 +1,16 @@
 [
     {
         "device": true,
-        "name": "HP Elitebook 820 G2",
+        "name": "HP Elitebook x360 1030 G8",
         "attribute" : {  
             "type": "Main computer",
-            "CPU": "Intel® Core™ i7-5600U",
-            "GPU": "Intel HD Graphics 5500",
+            "CPU": "Intel® Core™ i7-1185G7 (11th gen)",
+            "GPU": "Intel® Iris® Xe Graphics",
             "RAM": "16GB",
-            "OS": "Fedora 44"
+            "OS": "Fedora 45"
         },
-        "notes": "It works, but I would like a more powerful computer...",
-        "image": "https://raw.githubusercontent.com/Rph-nsmb/rph-nsmb.github.io/refs/heads/main/Assets/Home/E820.png"
+        "notes": "GNOME on tablets is so great",
+        "image": "https://raw.githubusercontent.com/Rph-nsmb/rph-nsmb.github.io/refs/heads/main/Assets/Home/X360-1030.png"
     },
 
     {
